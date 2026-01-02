@@ -1,0 +1,48 @@
+ body {
+     background-color: aliceblue;
+     background-image: url('mobile.jpg');
+     background-repeat: no-repeat;
+     background-size: 100% 100%;
+     background-attachment: fixed;
+ }
+
+ h1 {
+     font-style: italic;
+ }
+
+ table,th,td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    border-radius: 10px;
+    border-style: dotted;
+    border-color: red;
+ }
+
+ th, td {
+  background-color: #96D4D4;
+  padding: 15px;
+}
+th{
+    text-align: left;
+    border-spacing: 30px;
+}
+ div{
+    width: 30%;
+    display: flex;
+ }
+ .demo{
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid black;
+ }
+ .note{
+    font-size: 120%;
+ }
+ #myHeader{
+    background-color: cadetblue;
+    color: brown;
+    padding: 20px;
+    text-align: center;
+ }
+
+
