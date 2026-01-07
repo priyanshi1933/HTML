@@ -1,0 +1,25 @@
+.left-container{
+    border-radius: 20px;
+    height: 430px;
+    width: 300px;
+    flex: 1;
+    align-items: center;
+}
+.container{
+    display: flex;
+}
+.right-container{
+    height: 430px;
+    width: 70%;
+    align-items: center;
+}
+.rounded-corners {
+  border-radius: 100px; 
+  height: 200px;
+  width: 200px;
+}
+body{
+    background-image: url('background.jpg');
+}
+
+
